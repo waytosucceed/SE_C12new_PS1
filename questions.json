@@ -1,0 +1,195 @@
+{
+  "heading": "SE6_Introduction to Algebra",
+  "topics": [
+    {
+      "heading": "Introduction to Algebra",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": [
+            "Emma buys 4 hats (h) and 3 scarves (s). At the counter, she gets a $10 discount. Complete the expression to show the total cost after the discount:<br>(For Operations Press: +, -, x, /)<br> ______ h + ______ s ______ ______"
+          ],
+          "input": [ "","","",""
+          ],
+          "answer": ["4","3","-","10"]
+        },{
+          "questionNo": 2,
+          "question": [
+            "Omar saves “s’’ dollars a week. Lina saves three times as much as Omar, but she spends $8 every week. Expression for Lina’s total weekly money:<br>(For Operations Press: +, -, x, /)<br>  ______ s ______ ______"
+          ],
+          "input": [ "","",""
+          ],
+          "answer": ["3","-","8"]
+        },{
+          "questionNo": 3,
+          "question": [
+            "Noah sells 2 books at a fixed price (p). Later, he decides to increase the price of each book by $6.<br>The amount he would earn if he sells 2 at the new price:<br>(For Operations Press: +, -, x, /)<br>  ______ (p ______ ______)"
+          ],
+          "input": [ "","",""
+          ],
+          "answer": ["2","+","6"]
+        },{
+          "questionNo": 4,
+          "question": [
+            "A teacher buys erasers and rulers for her class. Each eraser costs $e, and each ruler costs $r. She buys 5 erasers, 7 rulers, and a sharpener for $3. The expression that shows the total cost of all items is:<br>(For Operations Press: +, -, x, /)<br> ______ e ______ ______ r ______ ______"
+          ],
+          "input": [ "","","","",""
+          ],
+          "answer": ["5","+","7","+","3"]
+        },{
+          "questionNo": 5,
+          "question": [
+            "Two brothers, Adam and Ryan (older brother), have an age difference of 3 years. If Ryan’s age is “r’’ then Adam’s age after 5 years is:<br>(For Operations Press: +, -, x, /)<br>  r ______ ______"
+          ],
+          "input": [ "",""
+          ],
+          "answer": ["+","2"]
+        },
+        {
+          "questionNo": 6,
+          "question": [
+            "Lina fills “s’’ jars with lemonade every week. Her brother fills 3 times as many jars, but breaks 2 jars. Expression for how many jars her brother delivers:<br>(For Operations Press: +, -, x, /)<br> ______ ______ s ______ ______"
+          ],
+          "input": [ "","","",""
+          ],
+          "answer": ["3","x","-","2"]
+        },{
+          "questionNo": 7,
+          "question": [
+            "A toy costs “t’’ dollars. Farhan buys 4 of them and also pays $10 for packaging. Write an expression for his total cost:<br>(For Operations Press: +, -, x, /)<br> ______ ______ t ______ ______"
+          ],
+          "input": [ "","","",""
+          ],
+          "answer": ["4","x","+","10"]
+        },{
+          "questionNo": 8,
+          "question": [
+            "Jia saves some rupees(r) every day. Her brother Arman saves 3 times more than Jia, but spends 5 rupees per day. Expression for Arman’s net savings per day:<br>(For Operations Press: +, -, x, /)<br> ______ r ______ ______"
+          ],
+          "input": [ "","",""
+          ],
+          "answer": ["3","-","5"]
+        },{
+          "questionNo": 9,
+          "question": [
+            "Aman buys x pens. Each pen costs $5 more than a pencil. If a pencil costs p dollars, total cost of the pens is:<br>(For Operations Press: +, -, x, /)<br> ______ x ( ______ + ______)"
+          ],
+          "input": [ "","",""
+          ],
+          "answer": ["x","p","5"]
+        },{
+          "questionNo": 10,
+          "question": [
+            "Sam runs 1 km on Monday. Then he runs “d’’ km for the next 6 days. Workout an expression to show the total distance run in a week:<br>(For Operations Press: +, -, x, /)<br> ______ ______ ( ______ ______ d)"
+          ],
+          "input": [ "","","",""
+          ],
+          "answer": ["1","+","6","x"]
+        },{
+          "questionNo": 11,
+          "question": [
+            "In a building each floor(f) has 6 rooms, and 3 people per room. What expression shows the total number of people?<br>(For Operations Press: +, -, x, /)<br>f x ______ x ______"
+          ],
+          "input": [ "",""
+          ],
+          "answer": ["6","3"]
+        },{
+    "questionNo": 12,
+    "question": [
+      "Some cookies were to be shared among a group of friends.<br>Zaid ate 2 cookies before sharing, and the rest were shared equally among the friends.<br>Which expression shows how many cookies each friend received?"
+    ],
+    "options": [
+      {
+                        "fraction": {
+                            "whole": "",
+                            "numerator": "c",
+                            "denominator": "f"
+                        }
+                    },
+                    {
+                        "fraction": {
+                          "whole": "",
+                            "numerator": "(c - f)",
+                            "denominator": "2"
+                        }
+                    },
+                    {
+                        "fraction": {
+                          "whole": "",
+                            "numerator": "(c - 2)",
+                            "denominator": "f"
+                        }
+                    },
+                    {
+                        "fraction": {
+                          "whole": "",
+                            "numerator": "2",
+                            "denominator": "c - f"
+                        }
+                    }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Square a number n, subtract 1, and then multiply the result by 4.<br>Sara wrote: 4 × (n² − 1)<br>Nida wrote: 4n² − 1<br>Who wrote it correctly?"
+    ],
+    "options": [
+      { "text": " Only Sara" },
+      { "text": " Only Nida" },
+      { "text": " Both are correct" },
+      { "text": " Neither is correct" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Two classmates are writing an expression for:<br>\"Cube a number, subtract 1, and divide by 3.\"<br>Ali writes: ",{
+                        "fraction": {
+                            "numerator": "(n³ − 1)",
+                            "denominator": "3"
+                        }
+                    },"<br>Zoya writes:",{
+                        "fraction": {
+                            "numerator": "n³",
+                            "denominator": "3"
+                        }
+                    }," - 1<br>Who wrote the correct expression?"
+    ],
+    "options": [
+      { "text": " Only Zoya" },
+      { "text": " Only Ali" },
+      { "text": " Both are correct" },
+      { "text": " Neither is correct" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "\"Square a number, subtract 5, then divide by 2.\"<br>Ali writes: ",{
+                        "fraction": {
+                            "numerator": "(n² − 5)",
+                            "denominator": "2"
+                        }
+                    },"<br>Zoya writes: n² − ",{
+                        "fraction": {
+                            "numerator": "5",
+                            "denominator": "2"
+                        }
+                    },"<br>Who is correct?"
+    ],
+    "options": [
+      { "text": " Only Ali" },
+      { "text": " Only Zoya" },
+      { "text": " Both" },
+      { "text": " Neither" }
+    ],
+    "answer": 0
+  }
+      ]
+    }
+  ]
+}
